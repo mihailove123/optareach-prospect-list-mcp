@@ -1,0 +1,28 @@
+{
+  "name": "optareach-prospect-list-mcp",
+  "version": "1.0.0",
+  "description": "Open-source optareach prospect list mcp built around the OptaReach public API.",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest"
+  },
+  "dependencies": {
+    "axios": "^0.21.1"
+  },
+  "devDependencies": {
+    "typescript": "^4.0.0",
+    "jest": "^26.0.0",
+    "ts-jest": "^26.0.0",
+    "@types/jest": "^26.0.0"
+  },
+  "keywords": [
+    "optareach",
+    "api",
+    "developer-tools",
+    "multi-platform",
+    "typescript"
+  ],
+  "author": "",
+  "license": "MIT"
+}
